@@ -15,6 +15,7 @@
     ../../modules/tailscale.nix
     ../../modules/wireguard.nix
     ../../modules/local-cloud-mount.nix
+    ../../modules/mesa-fix.nix
   ];
 
   boot.loader.systemd-boot.enable = true;
